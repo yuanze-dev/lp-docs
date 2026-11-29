@@ -16,9 +16,9 @@ description: 这里介绍的是芦笋录屏的视频剪辑功能
 
 ### 云空间剪辑 {#edit1}
 
-1、打开芦笋的客户端，点击上方的logo，可以进入[芦笋云空间](https://lusun.com/dashboard/videos/)
+1、打开芦笋的客户端，点击上方的「管理云空间」，可以进入[芦笋云空间](https://lusun.com/dashboard/videos/)
 
-<ImgCenter><img src="../public/.gitbook/assets/240521_004.png" alt="" width="371"></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/cloud-video-edit-step-1-v1.png" alt="新版芦笋录屏客户端顶部的「管理云空间」按钮" width="390"></ImgCenter>
 
 2、点击任意一条视频，进入「编辑」页面，点击右侧的「视频剪辑」
 
@@ -36,4 +36,4 @@ description: 这里介绍的是芦笋录屏的视频剪辑功能
 
 打开芦笋的客户端，点击专业录制结束后，会直接跳转进入编辑器，精修视频
 
-<ImgCenter><img src="../public/.gitbook/assets/bianjiqi.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/local-video-editor-v1.png" alt="新版芦笋录屏本地编辑器，包含视频预览、拆分按钮和下方时间轴" width="560"></ImgCenter>

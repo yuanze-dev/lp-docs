@@ -29,7 +29,7 @@ description: 这篇介绍了如何使用电脑端使用芦笋录屏，以及芦�
 
 **专业录制**：录制完，可以进入编辑器精修视频
 
-<ImgCenter><img src="../public/.gitbook/assets/liangzhong.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/recording-modes-v1.png" alt="录制按钮的下拉菜单：开始极速录制、开始专业录制" width="260"></ImgCenter>
 <ImgDesc>两种录制方式</ImgDesc>
 
 #### 三种录制模式 {#three}
@@ -69,7 +69,7 @@ description: 这篇介绍了如何使用电脑端使用芦笋录屏，以及芦�
 
 使用芦笋录制的视频，可以选择保存到本地，也可以选择保存到自己的云空间
 
-<ImgCenter><img src="../public/.gitbook/assets/cunchu.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/recording-storage-v1.png" alt="保存位置的下拉菜单：云空间、本地" width="260"></ImgCenter>
 
 ### 👉 云空间视频分享 {#share}
 

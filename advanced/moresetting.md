@@ -31,16 +31,16 @@ description: 如果你需要进行美颜设置、快捷键设置等，可以参�
 
 ### 快捷键功能 {#shortcut}
 
-路径：打开芦笋录屏客户端 - 上方的设置 - 快捷键
+路径：打开芦笋录屏客户端，点击顶部的「设置」，再选择左侧的「快捷键」。
 
-<ImgCenter><img src="../public/.gitbook/assets/kuaijiejianlusun.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/recording-shortcut-settings-v1.png" alt="新版快捷键设置页：开始专业录制、开始极速录制、录制区域等选项" width="540"></ImgCenter>
 <ImgDesc>芦笋录屏快捷键设置</ImgDesc>
 
 ### 鼠标放缩 {#scaling}
 
-路径：打开芦笋录屏客户端 - 上方的设置 - 通用
+路径：打开芦笋录屏客户端，点击顶部的「设置」，选择左侧的「通用」，向下滚动找到「点击时自动缩放」和「捕获键盘按键」。
 
-<ImgCenter><img src="../public/.gitbook/assets/shubiaogaoliang.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/recording-mouse-keyboard-guide-v1.png" alt="新版通用设置页，红框标出点击时自动缩放和捕获键盘按键两个开关" width="600"></ImgCenter>
 <ImgDesc>芦笋鼠标放缩/键盘捕获路径</ImgDesc>
 
 ***

@@ -20,9 +20,9 @@ description: 这里介绍了如何将本地视频上传到芦笋空间内，你�
 
 ### 手机端上传 {#phone}
 
-你可以打开芦笋录屏 APP，点击底部「空间」 - 「+号」 - 「上传视频」
+打开芦笋录屏 App，点击底部「视频」进入「空间」，再点击右上角「+」，选择「上传视频」。
 
-<ImgCenter><img src="../public/.gitbook/assets/mobileupload.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/mobile-video-upload-v1.png" alt="芦笋录屏 App 的空间页面，红圈标出底部「视频」和右上角「+」" width="260"></ImgCenter>
 <ImgDesc>移动端上传视频</ImgDesc>
 
 ***
