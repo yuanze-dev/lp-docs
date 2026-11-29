@@ -10,28 +10,16 @@ description: 如何隐藏芦笋录频的录制工具栏呢？这篇教程就够�
 
 ## 图文教程 {#post}
 
-### 方法一：快捷键隐藏/显示 {#first}
+### 在设置中开启或关闭 {#second}
 
-第一步：选择开始录制，进入 3 秒倒计时
+打开芦笋录屏主窗口，点击顶部的设置图标 →「通用」→ 在「录制行为」下找到「录制时隐藏工具栏」。打开开关后，录制时屏幕上不会显示工具栏；需要再次显示时，可在录制前关闭开关。
 
-第二步：录制开始后随时使用快捷键打开/隐藏工具栏
+<ImgCenter><img src="../public/.gitbook/assets/faq-hide-toolbar-v1.png" alt="通用设置中，红框和箭头标出录制时隐藏工具栏的开关" width="560"></ImgCenter>
+<ImgDesc>「通用」里的「录制时隐藏工具栏」开关</ImgDesc>
 
-<table><thead><tr><th width="164"></th><th width="230">Windows 系统</th><th>MacOS 系统</th></tr></thead><tbody><tr><td>快捷键</td><td>Ctrl + Shift +T</td><td>Command + Shift +T</td></tr></tbody></table>
+### 隐藏工具栏后如何停止录制 {#first}
 
-<ImgCenter><img src="../public/.gitbook/assets/kuaijiejian.png" alt="" width="50%"></ImgCenter>
-<ImgDesc>芦笋录屏的快捷键</ImgDesc>
-
-### 方法二：设置隐藏/显示 {#second}
-
-打开芦笋客户端 - 右上角头像 - 设置 - 录制设置
-
-::: warning 注意
-本功能支持 win10 及以上设备使用，设置后，录制过程中仍然可以看到工具栏/芦笋 logo，而录好的视频中工具栏/芦笋 logo 是隐藏的
-:::
-
-
-<ImgCenter><img src="../public/.gitbook/assets/shezhiyincang.png" alt=""></ImgCenter>
-<ImgDesc>芦笋录屏隐藏工具栏</ImgDesc>
+在 Windows 上，可以点击任务栏右下角的芦笋图标，或使用「停止录制」快捷键。可在「设置 → 快捷键」中查看或设置快捷键。
 
 ***
 

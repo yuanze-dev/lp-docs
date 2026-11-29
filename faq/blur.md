@@ -9,20 +9,21 @@ description: 如果你遇到了录制的视频有点模糊，有一些卡顿，�
 **情况 1**：芦笋免费基础版支持 720P 分辨率，高级版最高支持 4K 分辨率，录制效果更加清晰。所以可以先看看检查下自己的账号权益，以及设备的分辨率参数，当你是会员状态，选择了 4K 录制，但如果你的录制设备并不支持 4K 分辨率，那录制的视频将达不到 4K 分辨率
 
 **情况 2**：如果是录制的人像不清晰，可以在芦笋设置中，修改摄像头分辨率。分辨率选择的上限取决于摄像头硬件水平，一般电脑自带的摄像头像素比较低，人像可能会有模糊的情况，推荐使用外接高清摄像头。
-摄像头分辨率调整入口：打开芦笋客户端 - 选择「人像 + 屏幕」模式 - 点击人像下放的摄像头设置 - 摄像头 - 采集画质
+摄像头分辨率调整入口：选择「人像 + 屏幕」→ 在主窗口打开摄像头列表 → 点击所用摄像头右侧的设置图标 → 在「首选格式」里选择分辨率。
 
-<ImgCenter><img src="../public/.gitbook/assets/fenbianlv.png" alt="" width="80%"></ImgCenter>
-<ImgDesc>设置分辨率</ImgDesc>
+<ImgCenter><img src="../public/.gitbook/assets/faq-camera-device-settings-v1.png" alt="箭头指向摄像头名称右侧的设置图标" width="360"></ImgCenter>
+<ImgDesc>打开所用摄像头的设置</ImgDesc>
+
+<ImgCenter><img src="../public/.gitbook/assets/faq-camera-resolution-v1.png" alt="首选格式页面中，红框标出摄像头可用的分辨率和帧率" width="360"></ImgCenter>
+<ImgDesc>在「首选格式」中选择摄像头分辨率</ImgDesc>
 
 ## 如果视频卡顿 {#slow}
 
 **情况 1**：当你使用「人像 + 屏幕」录制模式时，同时使用美颜、抠像以及虚拟背景等特效功能，对电脑配置要求较高，若录制时出现人像卡顿问题，建议关闭部分特效、降低摄像头分辨率
 
-美颜功能开关入口：打开芦笋客户端 - 选择「人像 + 屏幕」模式 - 点击人像下放的摄像头设置 - 美颜设置
+关闭特效：选择「人像 + 屏幕」→ 打开浮动人像工具栏的设置 → 在「美颜滤镜」里把滤镜和一键美颜设为「无」，也可在「人物背景」里选择「无」。如需减轻电脑负担，也可以按上面的步骤降低摄像头分辨率。
 
-摄像头分辨率调整入口：打开芦笋客户端 - 选择「人像 + 屏幕」模式 - 点击人像下放的摄像头设置 - 摄像头 - 采集画质
-
-<ImgCenter><img src="../public/.gitbook/assets/shipinkadun.png" alt="" width="80%"></ImgCenter>
-<ImgDesc>设置入口，关闭美颜/人物背景</ImgDesc>
+<ImgCenter><img src="../public/.gitbook/assets/faq-portrait-effects-v1.png" alt="红框标出人物背景、美颜滤镜以及关闭滤镜和一键美颜的无选项" width="560"></ImgCenter>
+<ImgDesc>关闭美颜滤镜和人物背景的入口</ImgDesc>
 
 若以上教程无法解答问题，可以 [联系我们](../public/contact.md) 帮助解决。
