@@ -10,9 +10,9 @@ description: 这里介绍的是芦笋录屏电脑端的字幕教程，移动端�
 
 <ImgCenter><img src="../public/.gitbook/assets/zhangjie.png" alt=""></ImgCenter>
 
-1、打开芦笋的客户端，点击上方的logo，可以进入[芦笋云空间](https://lusun.com/dashboard/videos/)
+1、打开芦笋的客户端，点击上方的「管理云空间」，可以进入[芦笋云空间](https://lusun.com/dashboard/videos/)
 
-<ImgCenter><img src="../public/.gitbook/assets/240521_001.png" alt="" width="375"></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/video-chapter-cloud-space-v1.png" alt="红色箭头指向新版录屏客户端顶部的「管理云空间」云朵图标" width="375"></ImgCenter>
 
 2、点击任意一条视频，进入「编辑」页面，点击右侧的「章节」
 
