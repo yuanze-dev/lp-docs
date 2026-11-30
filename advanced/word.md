@@ -6,7 +6,7 @@ description: 这里介绍的是芦笋录屏电脑端的字幕教程，移动端�
 
 ## 视频教程 {#video}
 
-<iframe src="https://lusun.com/embed/?id=Rl8u4HXayYH" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=CirNdXkSmlC" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 图文教程 {text}
 

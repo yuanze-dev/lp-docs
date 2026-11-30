@@ -17,11 +17,11 @@ description: 介绍芦笋录屏支持的两种录制方式
 
 ## 极速模式
 
-<iframe src="https://lusun.com/embed/?id=trKjV4SNY5y" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=icoAMH0jYyn" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 专业模式
 
-<iframe src="https://lusun.com/embed/?id=4KvbmBSvFJw" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=66HOWWmu5Xa" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ***
 

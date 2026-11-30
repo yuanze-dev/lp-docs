@@ -6,7 +6,7 @@ description: 这篇介绍了如何使用电脑端使用芦笋录屏，以及芦�
 
 ## 整体介绍—如何使用电脑录制 {#overview}
 
-<iframe src="https://lusun.com/embed/?id=7IuthBZuwLx" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=dZqfOBVOqfF" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 分步教程 {#part}
 
@@ -36,7 +36,7 @@ description: 这篇介绍了如何使用电脑端使用芦笋录屏，以及芦�
 
 芦笋录屏提供了【仅人像】、【人像 + 屏幕】、【仅屏幕】三种录制模式，下面的简短视频演示了三种模式对应的效果，帮助你快速了解录制的主功能
 
-<iframe src="https://lusun.com/embed/?id=F7jdJEYKy67" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=PL9qs955Efs" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 #### 四种人像模式 {#fourth}
 
@@ -45,19 +45,19 @@ description: 这篇介绍了如何使用电脑端使用芦笋录屏，以及芦�
 <ImgCenter><img src="../public/.gitbook/assets/luping4renxiang.png" alt=""></ImgCenter>
 <ImgDesc>芦笋录屏录制人像的 4 种样式</ImgDesc>
 
-<iframe src="https://lusun.com/embed/?id=HHZzCyivDIv" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=AolzJvMdM6f" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 #### 绿幕抠像功能 {#pick}
 
 你可以在芦笋录屏使用绿幕抠像功能，实体绿幕会让抠像的效果更精致。可参考以下视频了解详情
 
-<iframe src="https://lusun.com/embed/?id=mB2OogeJnrt" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=T4QKtkUspQb" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 #### 其它设置项 {#others}
 
 你可以通过打开芦笋录屏的客户端，点击上方的「设置」，可以设置主题颜色、录制行为、快捷键等。在「人像+屏幕」的人像下方有个「摄像头设置」点击进入可以设置人像形状、开/关美颜、镜头翻转、人物背景等。
 
-<iframe src="https://lusun.com/embed/?id=iCqd6nkzT7D" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=d6VR6geDd9T" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 #### 录制中的操作介绍 {#actions}
 

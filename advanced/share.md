@@ -6,7 +6,7 @@ description: 这里介绍了怎样生成链接以及分享的设置
 
 ## 视频教程 {#video}
 
-<iframe src="https://lusun.com/embed/?id=AUnsMxah3gr" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=zu8VjIlLtDX" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 图文教程 {#text}
 
