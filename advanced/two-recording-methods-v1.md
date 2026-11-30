@@ -10,7 +10,7 @@ description: 介绍芦笋录屏支持的两种录制方式
 
 **专业录制**：录制完成后，可以进入编辑器精修视频。
 
-<ImgCenter><img src="../public/.gitbook/assets/liangzhong.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/recording-modes-v1.png" alt="录制按钮的下拉菜单：开始极速录制、开始专业录制" width="260"></ImgCenter>
 <ImgDesc>两种录制方式</ImgDesc>
 
 # 视频教程

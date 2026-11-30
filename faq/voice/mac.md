@@ -8,18 +8,11 @@ description: 如果你是 Mac 电脑需要录制系统声音，可以参考这�
 
 ### 第一步 {#first}
 
-打开「芦笋录屏」后，勾选：录制电脑系统声音
-
-<ImgCenter><img src="../../public/.gitbook/assets/luzhixty.png" alt="" width="50%"></ImgCenter>
-<ImgDesc>芦笋录屏录制界面</ImgDesc>
+打开「芦笋录屏」，在主窗口的「录制设置」中开启「录制系统音频」。
 
 ### 第二步 {#second}
 
-你需要按照系统提示，安装一个声卡驱动，接着输入电脑开机密码，授权安装声卡驱动即可完成
-
-
-<ImgCenter><img src="../../public/.gitbook/assets/shouquanqudong.png" alt=""></ImgCenter>
-<ImgDesc>点击安装声卡驱动，然后输入密码授权</ImgDesc>
+如果芦笋提示安装声卡驱动，请按提示点击安装。macOS 弹出授权窗口时，输入 Mac 登录密码完成授权。
 
 ### 第三步 {#third}
 

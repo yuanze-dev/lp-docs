@@ -10,15 +10,20 @@ description: 这里的常见问题主要介绍了芦笋录屏视频存储到哪�
 
 ### Q1. 本地的视频保存到哪里了？{#q1}
 
-录制的视频可以选择保存到本地，保存本地的路径支持自定义：点击主窗口设置 → 通用 → 存储
+录制的视频可以选择保存到本地。要更改保存位置，点击主窗口顶部的设置图标 →「通用」→ 滑到「存储」→ 点击「选择文件夹」。
 
-<ImgCenter><img src="../public/.gitbook/assets/shipinbaocunbendi.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/faq-save-location-v1.png" alt="通用设置的存储区域，红框和箭头标出选择文件夹按钮" width="560"></ImgCenter>
 <ImgDesc>自定义视频存储路径</ImgDesc>
 
-也可通过如下方式查询上次视频保存位置：点击客户端主窗口上方的历史录制 
+也可通过历史录制查询某个视频的本地位置：点击主窗口顶部的时钟图标，打开「历史录制」。
 
-<ImgCenter><img src="../public/.gitbook/assets/lishiluzhi.png" alt=""></ImgCenter>
-<ImgDesc>该路径为上次视频保存位置，点击"文件夹"按钮，自动弹出对应文件夹</ImgDesc>
+<ImgCenter><img src="../public/.gitbook/assets/faq-history-entry-v1.png" alt="箭头指向主窗口顶部的历史录制时钟图标" width="340"></ImgCenter>
+<ImgDesc>打开「历史录制」</ImgDesc>
+
+将鼠标移到对应视频的缩略图上，再点击「文件夹」，即可打开视频所在的文件夹。
+
+<ImgCenter><img src="../public/.gitbook/assets/faq-history-folder-v1.png" alt="鼠标移到历史录制的视频上后，红框标出文件夹按钮" width="340"></ImgCenter>
+<ImgDesc>点击「文件夹」查看视频的本地保存位置</ImgDesc>
 
 ### Q2. 保存到提示本地失败怎么办？{#q2}
 
@@ -30,7 +35,7 @@ description: 这里的常见问题主要介绍了芦笋录屏视频存储到哪�
 
 提示保存失败的视频 - 切换保存地点为："保存至云空间"，然后从「云空间」下载视频
 
-<ImgCenter><img src="../public/.gitbook/assets/xiazai.png" alt=""></ImgCenter>
+<ImgCenter><img src="../public/.gitbook/assets/faq-cloud-download-v1.png" alt="云空间视频页面右上角，红框和箭头标出下载按钮" width="340"></ImgCenter>
 <ImgDesc>从云空间，下载对应视频</ImgDesc>
 
 ### Q3.我的视频为什么会保存成 webm 格式？{#q3}

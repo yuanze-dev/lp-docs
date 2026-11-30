@@ -15,15 +15,10 @@ description: 芦笋录屏如果在手机录制？无论是安卓手机，还是 
 #### 👉 录制前的设置 {#android-before}
 
 1. 打开芦笋官网 [lusun.com](https://lusun.com/download) 或者软件商城搜索「芦笋」并下载
-2. 打开手机设置 - 应用设置 - 应用管理 - 芦笋 - 打开芦笋通知权限、允许芦笋悬浮在所有应用最上层👇
+2. 点击首页下方的绿色按钮。首次录制时，如果出现「权限请求」弹窗，点击「允许」，并按提示完成授权👇
 
-<ImgCenter><img src="../public/.gitbook/assets/anzhuop1.png" alt=""></ImgCenter>
-<ImgDesc>lusun 权限设置</ImgDesc>
-
-3. 点击「创建视频」下方按钮开始录制，选择「允许芦笋悬浮在所有应用的最上层」以调用录制悬浮球，然后点击「立即开始」👇
-
-<ImgCenter><img src="../public/.gitbook/assets/anzhuop2.png" alt=""></ImgCenter>
-<ImgDesc>打开「允许显示在其他应用上层」</ImgDesc>
+<ImgCenter><img src="../public/.gitbook/assets/android-permission-request-v1.png" alt="芦笋录屏的权限请求弹窗，右下角有允许按钮" width="320"></ImgCenter>
+<ImgDesc>权限请求：按提示开启「显示在其他应用的上层」</ImgDesc>
 
 #### 👉 录制过程中的操作 {#android-progress}
 
@@ -36,8 +31,8 @@ description: 芦笋录屏如果在手机录制？无论是安卓手机，还是 
 
 #### 👉 录制后的视频编辑与分享 {#android-after}
 
-1. 打开「空间」，对视频修改名称、移动至文件夹方便管理
-2. 点击分享一键转发至微信，或复制视频链接并分享
+1. 打开「视频」，进入视频详情页，点击更多可以修改名称、移动至文件夹、下载或删除视频
+2. 点击分享可以一键转发至微信，或复制视频链接/生成海报并分享
 3. 点击视频上方的「高级报表」，查看视频访问数据
 
 <ImgCenter><img src="../public/.gitbook/assets/anzhuop4.jpeg" alt=""></ImgCenter>

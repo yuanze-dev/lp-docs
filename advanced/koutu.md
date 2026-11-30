@@ -13,20 +13,20 @@ description: 如果你录制的人像希望是抠图效果的，可以参考以�
 ### 👉 白墙抠像法 {#white}
 
 1. 打开芦笋客户端，选择「人像 + 屏幕」方式
-2. 鼠标放到人像上，点击「人像抠图」即可
+2. 将鼠标移到人像预览上，点击下方工具栏里的「背景」图标，再选择「人像抠图」
 3. 打开要讲解的 PPT 等页面，人像自动出现在页面上，即可「开始录制」
 
-<ImgCenter><img src="../public/.gitbook/assets/bqkouxiang.png" alt=""></ImgCenter>
-<ImgDesc>芦笋录屏一键抠人像</ImgDesc>
+<ImgCenter><img src="../public/.gitbook/assets/portrait-cutout-guide-v1.png" alt="一键抠人像：1. 点击人像下方的背景图标；2. 选择人像抠图" width="400"></ImgCenter>
+<ImgDesc>芦笋录屏一键抠人像：① 点击「背景」图标，② 选择「人像抠图」</ImgDesc>
 
 ### 👉 绿幕抠像法 {#green}
 
-1. 打开客户端，选择「人像 + 屏幕」方式 - 摄像头设置
-2. 选择「人物背景」 - 绿幕抠图
-3. 调整颜色、相似度等参数，实现较好的抠图效果后即可「开始录制」
+1. 打开芦笋客户端，选择「人像 + 屏幕」，点击人像下方工具栏的齿轮打开摄像头设置
+2. 进入「人物背景」，选择「绿幕抠图」
+3. 拖动「抠像强度」滑块，预览效果满意后点击「开始录制」
 
-<ImgCenter><img src="../public/.gitbook/assets/LMkouxiang.png" alt=""></ImgCenter>
-<ImgDesc>芦笋绿幕抠像</ImgDesc>
+<ImgCenter><img src="../public/.gitbook/assets/green-screen-cutout-guide-v1.png" alt="绿幕抠像：1. 在人物背景中选择绿幕抠图；2. 拖动抠像强度滑块" width="520"></ImgCenter>
+<ImgDesc>芦笋绿幕抠像：① 选择「绿幕抠图」，② 调整「抠像强度」</ImgDesc>
 
 ## 👀 常见问题 {#faq}
 

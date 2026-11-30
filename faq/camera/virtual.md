@@ -8,11 +8,10 @@ description: 如果你无法使用芦笋录屏的虚拟背景或智能抠像，�
 
 1. 虚拟背景与智能抠像对电脑系统有较高要求，部分 Win7 电脑可以尝试修改电脑主题为“Windows 7”，若依旧无法使用，可能是系统版本较低，建议仅开启圆形或方形头像\
    Win7 修改主题可以参考：[https://jingyan.baidu.com/article/d169e1865bff5f026611d8cd.html](https://jingyan.baidu.com/article/d169e1865bff5f026611d8cd.html)
-2. 如果你是旧版芦笋录屏软件，开启了绿幕抠像，但录制场景没有实体绿幕时，是无法显示抠像效果的。需在在设置中关闭绿幕功能，即可使用虚拟背景与抠像功能\
-   关闭路径：打开芦笋 - 右上角头像 - 设置 - 摄像头 - 我有绿幕
+2. 如果当前选中了「绿幕抠图」，但录制场景没有实体绿幕，可以在浮动人像工具栏打开设置，进入「人物背景」。选择「无」可关闭背景效果，也可以直接切换到「人像抠图」或「虚拟背景」。
 
-<ImgCenter><img src="../../public/.gitbook/assets/guanbilvmu.png" alt="" width="80%"></ImgCenter>
-<ImgDesc>关闭绿幕</ImgDesc>
+<ImgCenter><img src="../../public/.gitbook/assets/faq-portrait-background-v1.png" alt="人物背景页面中，红框标出无、人像抠图和虚拟背景选项" width="560"></ImgCenter>
+<ImgDesc>选择「无」关闭绿幕效果，或切换为「人像抠图」或「虚拟背景」</ImgDesc>
 
 ***
 
