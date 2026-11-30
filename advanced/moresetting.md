@@ -6,7 +6,7 @@ description: 如果你需要进行美颜设置、快捷键设置等，可以参�
 
 你将通过这篇文档了解到如何开启/关闭美颜、镜像、快捷键设置和鼠标放缩/键盘捕获等功能。
 
-<iframe src="https://lusun.com/embed/?id=iCqd6nkzT7D" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=d6VR6geDd9T" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ### 美颜设置 {#beauty}
 

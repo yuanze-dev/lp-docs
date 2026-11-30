@@ -6,7 +6,7 @@ description: 这里介绍了如何将本地视频上传到芦笋空间内，你�
 
 ## 视频教程 {#video}
 
-<iframe src="https://lusun.com/embed/?id=0ycmmayPeOm" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=Yv08hGPQL6I" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ### 电脑端上传 {#pc}
 

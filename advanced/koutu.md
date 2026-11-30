@@ -6,7 +6,7 @@ description: 如果你录制的人像希望是抠图效果的，可以参考以�
 
 ## 视频教程 {#video}
 
-<iframe src="https://lusun.com/embed/?id=mB2OogeJnrt" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=T4QKtkUspQb" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 图文教程 {#post}
 

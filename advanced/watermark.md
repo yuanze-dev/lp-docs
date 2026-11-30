@@ -6,7 +6,7 @@ description: 这里介绍的是如何给芦笋录屏的视频添加水印
 
 ## 视频教程 {#video}
 
-<iframe src="https://lusun.com/embed/?id=gicvKrQjt5H" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=inKvy3thfwX" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 文字教程 {#post}
 

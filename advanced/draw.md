@@ -6,7 +6,7 @@ description: 这里介绍的是芦笋如何使用画笔功能
 
 ## 芦笋画布视频教程 {#huabu}
 
-<iframe src="https://lusun.com/embed/?id=RcYxtf6sXuR" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="https://lusun.com/embed/?id=fyjFOcc5u15" width="100%" height="500px" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 打开方式：在网页端-个人空间，或电脑--客户端的录制侧边栏里面
 
